@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Painel de Leitos - Hospital HM</title>
+    <link rel="stylesheet" href="/static/css/style.css?v=20260806-1">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+    <link rel="shortcut icon" href="/static/image/logo leito.png" type="image">
+</head>
+<body>
+    <div class="container">
+        <!-- PAINEL PRINCIPAL -->
+        <div class="main-panel" id="mainPanel">
+            <div class="hospital-logo">
+                <img src="https://digital.saude.ce.gov.br/resource/integrash/clientes/logo_hm.png" alt="Hospital HM">
+            </div>
+
+            <div class="main-content">
+                <div class="unidade-display" id="displayUnidade">--</div>
+
+                <div class="leito-display" id="displayLeito">--</div>
+
+                <div class="status-display" id="displayStatus">Disponível</div>
+            </div>
+
+            <div class="update-indicator">
+                <div class="pulse-dot"></div>
+                <span class="update-time" id="updateTime">Agora</span>
+            </div>
+        </div>
+
+        <!-- PAINEL LATERAL -->
+        <div class="side-panel">
+            <div class="filas-grid">
+                <section class="fila-coluna">
+                    <div class="fila-title fila-title-disponiveis">
+                        <i class="fa-solid fa-bed"></i>
+                        Leitos disponíveis
+                    </div>
+                    <div class="fila-container" id="filaDisponiveis">
+                        <div class="fila-empty">Carregando...</div>
+                    </div>
+                </section>
+
+                <section class="fila-coluna">
+                    <div class="fila-title fila-title-movimentacao">
+                        <i class="fa-solid fa-bed-pulse"></i>
+                        Alta e desocupados
+                    </div>
+                    <div class="fila-container" id="filaAltaDesocupados">
+                        <div class="fila-empty">Carregando...</div>
+                    </div>
+                </section>
+            </div>
+
+            <div class="info-box">
+                <div class="info-box-title">ℹ️ Informações</div>
+                <div class="info-box-content">
+                    <div>Painel de leitos disponíveis</div>
+                    <strong>Desenvolvido por NUTIC</strong>
+                    <div>Atualizado automaticamente</div>
+                    <div id="horaAtual">
+                        <strong>--:--</strong>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="/static/js/painel_display_tv.js?v=20260806-1"></script>
+</body>
+</html>
